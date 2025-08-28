@@ -1,0 +1,41 @@
+.admin-orders-container {
+  padding: 30px;
+  background: #f9f9f9;
+  min-height: 90vh;
+}
+
+.admin-orders-title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.status.pending {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.status.delivered {
+  background: #d4edda;
+  color: #155724;
+}
